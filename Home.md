@@ -1,1 +1,2 @@
-Welcome to the android-diagrams wiki!
+
+* [Firefox Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
