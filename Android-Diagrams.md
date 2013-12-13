@@ -2,11 +2,13 @@
 * [Platform software module structure (Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf?raw=true)
 
 ## graphics
-* [DisplayDevice (Android JB4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.4.pdf?raw=true)
+* [DisplayDevice (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.4.pdf?raw=true)
 * [DisplayDevice (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.3.pdf?raw=true)
 * [HWComposer (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/HWComposer_4.3.pdf?raw=true)
-* [Layer (Android JB4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.4.pdf?raw=true)
+* [Layer (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.4.pdf?raw=true)
 * [Layer (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.3.pdf?raw=true)
 
+## media
+* [GraphicBufferSource (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/GraphicBufferSource_4.4.pdf?raw=true)
 ## others
 * [Firefox OS Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
