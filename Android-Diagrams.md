@@ -2,7 +2,8 @@
 * [Platform software module structure (Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf)
 
 ## graphics
-* [DisplayDevice (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.4.pdf)
+* DisplayDevice
+  * [DisplayDevice (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.4.pdf)
 * [DisplayDevice (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.3.pdf)
 * [HWComposer (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/HWComposer_4.3.pdf)
 * [Layer (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.4.pdf)
