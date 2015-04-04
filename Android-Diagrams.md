@@ -4,14 +4,18 @@
 ## graphics
 * DisplayDevice
   * [DisplayDevice (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.4.pdf)
-* [DisplayDevice (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.3.pdf)
-* [HWComposer (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/HWComposer_4.3.pdf)
-* [Layer (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.4.pdf)
-* [Layer (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.3.pdf)
-* [ANativeWindow (Android L5.0)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_5.0.pdf)
-* [ANativeWindow (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_4.4.pdf)
-* [ANativeWindow (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_4.3.pdf)
-* [Presentation (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/raw/master/graphics/Presentation_5.1.pdf)
+  * [DisplayDevice (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/DisplayDevice_4.3.pdf)
+* HWComposer
+  * [HWComposer (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/HWComposer_4.3.pdf)
+* Layer
+  * [Layer (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.4.pdf)
+  * [Layer (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/Layer_4.3.pdf)
+* ANativeWindow
+  * [ANativeWindow (Android L5.0)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_5.0.pdf)
+  * [ANativeWindow (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_4.4.pdf)
+  * [ANativeWindow (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_4.3.pdf)
+* Presentation
+  * [Presentation (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/raw/master/graphics/Presentation_5.1.pdf)
 
 ## media
 * [GraphicBufferSource (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/GraphicBufferSource_4.4.pdf)
