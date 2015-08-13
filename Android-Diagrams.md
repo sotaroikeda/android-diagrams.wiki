@@ -21,5 +21,8 @@
 * [MediaCodecSource (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/MediaCodecSource_5.1.pdf)
 * [GraphicBufferSource (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/GraphicBufferSource_4.4.pdf)
 
+## system
+* [WiredAccessoryManager (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/system/WiredAccessoryManager_5.1.pdf)
+
 ## others
 * [Firefox OS Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
