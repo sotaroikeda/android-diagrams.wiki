@@ -18,6 +18,9 @@
   * [Presentation (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/raw/master/graphics/Presentation_5.1.pdf)
 
 ## media
+* [MediaRouter (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/MediaRouter_5.1.pdf)
+* [VolumeUI (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/VolumeUI_5.1.pdf)
+* [MediaSession (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/MediaSession_5.1.pdf)
 * [MediaCodecSource (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/MediaCodecSource_5.1.pdf)
 * [GraphicBufferSource (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/GraphicBufferSource_4.4.pdf)
 
