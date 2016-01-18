@@ -19,6 +19,7 @@
 
 ## media
 * [TvView (Android M6.0)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/TvView_6.0.pdf)
+* [TvInputHardwareManager (Android M6.0)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/TvInputHardwareManager_6.0.pdf)
 * [MediaRouter (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/MediaRouter_5.1.pdf)
 * [VolumeUI (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/VolumeUI_5.1.pdf)
 * [MediaSession (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/MediaSession_5.1.pdf)
