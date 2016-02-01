@@ -27,6 +27,7 @@
 * [GraphicBufferSource (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/media/GraphicBufferSource_4.4.pdf)
 
 ## system
+* [HdmiControlService (Android M6.0)](https://github.com/sotaroikeda/android-diagrams/blob/master/system/HdmiControlService_6.0.pdf)
 * [UsbAlsaManager (Android M6.0)](https://github.com/sotaroikeda/android-diagrams/blob/master/system/UsbAlsaManager_6.0.pdf)
 * [UsbAudioManager (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/system/UsbAudioManager_5.1.pdf)
 * [WiredAccessoryManager (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/system/WiredAccessoryManager_5.1.pdf)
