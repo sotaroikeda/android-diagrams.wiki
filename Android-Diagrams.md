@@ -33,4 +33,4 @@
 * [WiredAccessoryManager (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/blob/master/system/WiredAccessoryManager_5.1.pdf)
 
 ## others
-* [Firefox OS Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
+* [Firefox Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
