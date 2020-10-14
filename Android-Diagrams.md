@@ -14,6 +14,8 @@
   * [ANativeWindow (Android L5.0)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_5.0.pdf)
   * [ANativeWindow (Android KK4.4)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_4.4.pdf)
   * [ANativeWindow (Android JB4.3)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ANativeWindow_4.3.pdf)
+* ASurfaceControl
+  * [ASurfaceControl (Android 10)](https://github.com/sotaroikeda/android-diagrams/blob/master/graphics/ASurfaceControl_10.0.pdf)
 * Presentation
   * [Presentation (Android L5.1)](https://github.com/sotaroikeda/android-diagrams/raw/master/graphics/Presentation_5.1.pdf)
 
